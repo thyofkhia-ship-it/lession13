@@ -88,7 +88,9 @@ h1 {
   text-align: center;
 }
 
-img{
+/* ===== Bố cục ưu tiên điện thoại trước ===== */
+
+img {
   max-width: 100%;
   height: auto;
 } 
